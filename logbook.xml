@@ -5,6 +5,15 @@
     <description>Aggiornamenti di Logbook</description>
     <language>it</language>
     <item>
+      <title>Logbook 1.0.1</title>
+      <pubDate>Mon, 30 Nov 2026 11:49:10 +0100</pubDate>
+      <sparkle:version>1.0.1</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Trascinando un'annotazione con il tasto Opzione (⌥) premuto se ne sposta una copia; l'originale resta al suo posto. ⌘Z toglie la copia.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/oficina-progettazione/oficina-aggiornamenti/releases/download/logbook-1.0.1/Logbook-1.0.1.dmg" sparkle:edSignature="KF0ZQ0LEx6AYD80KJ1L/x+Uq9Hd3lmB/K/VUnnWaD3WjIc7eNIME9W1oiwRLWHE+DvB02TWPbWg+QsKeRwZdDg==" length="2174014" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Logbook 1.0.0</title>
       <pubDate>Mon, 30 Nov 2026 11:05:16 +0100</pubDate>
       <sparkle:version>1.0.0</sparkle:version>
