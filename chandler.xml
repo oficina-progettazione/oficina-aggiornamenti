@@ -5,6 +5,15 @@
     <description>Aggiornamenti di Chandler</description>
     <language>it</language>
     <item>
+      <title>Chandler 1.0.2</title>
+      <pubDate>Mon, 30 Nov 2026 11:12:08 +0100</pubDate>
+      <sparkle:version>1.0.2</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Avvio molto più veloce: la finestra si apre subito e le immagini non aspettano più Google Drive&lt;/p&gt;</description>
+      <enclosure url="https://github.com/oficina-progettazione/oficina-aggiornamenti/releases/download/chandler-1.0.2/Chandler-1.0.2.dmg" sparkle:edSignature="9cXjftgfUDvsx+Xh8RQxE+MxrgMEchzv3OqYGs7yCrYX9r8bTcRXj8VznR1hDy7hLguQAnB68EFk3sbEDFG7Cw==" length="1729694" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Chandler 1.0.1</title>
       <pubDate>Fri, 27 Nov 2026 21:30:28 +0100</pubDate>
       <sparkle:version>1.0.1</sparkle:version>
