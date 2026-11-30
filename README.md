@@ -6,7 +6,7 @@ Qui ci sono solo le app pronte da installare e l'elenco delle versioni che le ap
 |---|---|---|
 | Canvas | 0.2.4 | [Canvas-0.2.4.dmg](https://github.com/oficina-progettazione/oficina-aggiornamenti/releases/download/canvas-0.2.4/Canvas-0.2.4.dmg) |
 | Chandler | 1.0.2 | [Chandler-1.0.2.dmg](https://github.com/oficina-progettazione/oficina-aggiornamenti/releases/download/chandler-1.0.2/Chandler-1.0.2.dmg) |
-| Logbook | 1.0.1 | [Logbook-1.0.1.dmg](https://github.com/oficina-progettazione/oficina-aggiornamenti/releases/download/logbook-1.0.1/Logbook-1.0.1.dmg) |
+| Logbook | 1.0.2 | [Logbook-1.0.2.dmg](https://github.com/oficina-progettazione/oficina-aggiornamenti/releases/download/logbook-1.0.2/Logbook-1.0.2.dmg) |
 | Lookout | 1.9.5 | [Lookout-1.9.5.dmg](https://github.com/oficina-progettazione/oficina-aggiornamenti/releases/download/lookout-1.9.5/Lookout-1.9.5.dmg) |
 
 ## Installare su un altro Mac

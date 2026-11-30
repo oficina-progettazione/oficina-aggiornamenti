@@ -5,6 +5,15 @@
     <description>Aggiornamenti di Logbook</description>
     <language>it</language>
     <item>
+      <title>Logbook 1.0.2</title>
+      <pubDate>Mon, 30 Nov 2026 12:26:20 +0100</pubDate>
+      <sparkle:version>1.0.2</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Corretto: il testo cambiato (doppio clic o riquadro a destra) non torna più a quello di prima.&lt;/p&gt;&lt;p&gt;Caselle di testo: otto nodi per allargarle e stringerle; il testo va a capo dentro e la larghezza resta anche cambiando il testo.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/oficina-progettazione/oficina-aggiornamenti/releases/download/logbook-1.0.2/Logbook-1.0.2.dmg" sparkle:edSignature="oWUsDOfKrOs3eFAUBhIP9Y94Fr1ZPXfxhyGrg0Z/21FKh/jqAE7O8AnY73pmedrBJSCjflT3UUVvZIqB1K8ZDw==" length="2175012" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Logbook 1.0.1</title>
       <pubDate>Mon, 30 Nov 2026 11:49:10 +0100</pubDate>
       <sparkle:version>1.0.1</sparkle:version>
