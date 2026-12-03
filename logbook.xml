@@ -5,6 +5,15 @@
     <description>Aggiornamenti di Logbook</description>
     <language>it</language>
     <item>
+      <title>Logbook 1.0.4</title>
+      <pubDate>Thu, 03 Dec 2026 19:08:28 +0100</pubDate>
+      <sparkle:version>1.0.4</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Forme modificabili: rettangoli, evidenziati, nuvolette e mano libera si allungano, si stringono e si ruotano con le maniglie (pomello tondo per ruotare, Maiuscole = in proporzione o a scatti di 15°)&lt;/p&gt;&lt;p&gt;Frecce e linee: si tira ciascun estremo&lt;/p&gt;&lt;p&gt;Nel riquadro a destra: misure in mm, rotazione, ±90° e Raddrizza&lt;/p&gt;</description>
+      <enclosure url="https://github.com/oficina-progettazione/oficina-aggiornamenti/releases/download/logbook-1.0.4/Logbook-1.0.4.dmg" sparkle:edSignature="cHqQp+2gE9PNKKtN5cG704KswJuZykSE5EDiUbIy3j6fpZM3hgwk2pmcLeeZPToEokNqG+YOtvc+NXPoE6yXAw==" length="2222221" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Logbook 1.0.3</title>
       <pubDate>Tue, 01 Dec 2026 15:19:44 +0100</pubDate>
       <sparkle:version>1.0.3</sparkle:version>
